@@ -75,8 +75,18 @@ Examples of questions answered:
 8. Project Outcome
 
 The project demonstrates the use of spreadsheet-based data cleaning, exploratory analysis, Pivot Tables, data visualization, and dashboard development for retail business analysis.
+9. How to Access the Project
 
-9. Repository Structure
+1. Open the Dashboard folder.
+2. Download Retail_Sales_Analysis.xlsx.
+3. Open the workbook using WPS Spreadsheets or Microsoft Excel.
+4. Explore the analysis sheets and dashboard.
+
+10. Project Status
+
+Completed initial data cleaning, exploratory analysis, PivotTables, and dashboard development. Further validation and improvements are ongoing.
+
+11. Repository Structure
 
 - Data: Dataset used in the project.
 - Dashboard: Final WPS spreadsheet dashboard.
